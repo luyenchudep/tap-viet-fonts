@@ -37,6 +37,7 @@ jobs:
           fontbakery check-googlefonts \
             --loglevel WARN \
             --succinct \
+            --full-lists \
             --ghmarkdown out/${{ matrix.family }}.md \
             --html out/${{ matrix.family }}.html \
             --json out/${{ matrix.family }}.json \
