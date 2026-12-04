@@ -1,17 +1,24 @@
 # Font Sources
 
-This directory will hold the UFO source files, designspace files, and `config.yaml` for building the fonts with `gftools builder`.
+This directory holds the UFO source files and `config.yaml` for building the fonts with `gftools builder`.
 
-## Current build workflow
+## Building
 
-Currently, the TrueType fonts in [`fonts/ttf/`](../fonts/ttf/) are generated directly from the stroke data of the Tap viet chu dep web application using the generator scripts at:
+The UFO directories in `sources/` are exported from the stroke data of the [Tap viet chu dep](https://github.com/luyenchudep/luyenchudep.github.io/tree/main/tools/font) application repository. Do not edit the UFO files by hand.
 
-https://github.com/luyenchudep/luyenchudep.github.io/tree/main/tools/font
-
-To rebuild the fonts, run the build commands documented in the top-level [`README.md`](../README.md) from a local clone of the application repository placed alongside this repository:
+To regenerate the UFO sources from a local clone of the application repository placed alongside this repository:
 
 ```sh
 npm install --prefix tools/font
-node tools/font/sinh-font.js --ra ../tap-viet-fonts/fonts/ttf
-node tools/font/sinh-font-vd.js --ra ../tap-viet-fonts/fonts/ttf
+node tools/font/sinh-font.js --ufo ../tap-viet-fonts/sources
+node tools/font/sinh-font-vd.js --ufo ../tap-viet-fonts/sources
 ```
+
+To build the static TrueType fonts into [`fonts/ttf/`](../fonts/ttf/) and run Font Bakery checks locally from the root of this repository:
+
+```sh
+make venv build
+make test
+```
+
+GitHub Actions (`.github/workflows/build.yaml`) automatically builds the fonts with `gftools builder` and runs Font Bakery on every pull request (as well as pushes to `main`).

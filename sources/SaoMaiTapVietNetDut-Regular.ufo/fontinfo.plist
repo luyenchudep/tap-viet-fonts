@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ascender</key>
+	<integer>1200</integer>
+	<key>capHeight</key>
+	<integer>800</integer>
+	<key>copyright</key>
+	<string>Copyright 2026 The Tap Viet Fonts Project Authors (https://github.com/luyenchudep/tap-viet-fonts)</string>
+	<key>descender</key>
+	<integer>-512</integer>
+	<key>familyName</key>
+	<string>Sao Mai Tap Viet Net Dut</string>
+	<key>italicAngle</key>
+	<integer>0</integer>
+	<key>openTypeHeadCreated</key>
+	<string>2026/11/27 00:00:00</string>
+	<key>openTypeHheaAscender</key>
+	<integer>1200</integer>
+	<key>openTypeHheaDescender</key>
+	<integer>-512</integer>
+	<key>openTypeHheaLineGap</key>
+	<integer>0</integer>
+	<key>openTypeNameDescription</key>
+	<string>Vietnamese primary school handwriting with monoline strokes, following the school model of Decision 31/2002/QD-BGDDT. Built from the stroke data of the Tap viet chu dep app (https://luyenchudep.github.io).</string>
+	<key>openTypeNameDesigner</key>
+	<string>The Tap Viet Fonts Project Authors</string>
+	<key>openTypeNameDesignerURL</key>
+	<string>https://github.com/luyenchudep/tap-viet-fonts</string>
+	<key>openTypeNameLicense</key>
+	<string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+	<key>openTypeNameLicenseURL</key>
+	<string>https://openfontlicense.org</string>
+	<key>openTypeNameManufacturer</key>
+	<string>The Tap Viet Fonts Project Authors</string>
+	<key>openTypeNameManufacturerURL</key>
+	<string>https://github.com/luyenchudep/tap-viet-fonts</string>
+	<key>openTypeOS2CodePageRanges</key>
+	<array>
+		<integer>0</integer>
+		<integer>8</integer>
+	</array>
+	<key>openTypeOS2Selection</key>
+	<array>
+		<integer>7</integer>
+	</array>
+	<key>openTypeOS2Type</key>
+	<array/>
+	<key>openTypeOS2TypoAscender</key>
+	<integer>1200</integer>
+	<key>openTypeOS2TypoDescender</key>
+	<integer>-512</integer>
+	<key>openTypeOS2TypoLineGap</key>
+	<integer>0</integer>
+	<key>openTypeOS2WeightClass</key>
+	<integer>400</integer>
+	<key>openTypeOS2WidthClass</key>
+	<integer>5</integer>
+	<key>openTypeOS2WinAscent</key>
+	<integer>1200</integer>
+	<key>openTypeOS2WinDescent</key>
+	<integer>512</integer>
+	<key>postscriptFontName</key>
+	<string>SaoMaiTapVietNetDut-Regular</string>
+	<key>postscriptUnderlinePosition</key>
+	<integer>-128</integer>
+	<key>postscriptUnderlineThickness</key>
+	<integer>48</integer>
+	<key>styleMapFamilyName</key>
+	<string>Sao Mai Tap Viet Net Dut</string>
+	<key>styleMapStyleName</key>
+	<string>regular</string>
+	<key>styleName</key>
+	<string>Regular</string>
+	<key>unitsPerEm</key>
+	<integer>1000</integer>
+	<key>versionMajor</key>
+	<integer>0</integer>
+	<key>versionMinor</key>
+	<integer>200</integer>
+	<key>xHeight</key>
+	<integer>320</integer>
+</dict>
+</plist>

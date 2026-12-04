@@ -1,0 +1,23 @@
+# Cấu hình gftools builder cho các họ font Tập Viết.
+# Các thư mục UFO do bộ sinh trong app xuất ra (xem sources/README.md), không sửa tay.
+# Chỉ dựng font tĩnh TTF, không hint.
+sources:
+  - SaoMaiTapViet-Regular.ufo
+  - SaoMaiTapViet-Italic.ufo
+  - SaoMaiTapViet-Bold.ufo
+  - SaoMaiTapViet-BoldItalic.ufo
+  - SaoMaiTapVietNetDut-Regular.ufo
+  - SaoMaiTapVietNetDut-Italic.ufo
+  - Xoan-Regular.ufo
+  - Xoan-Italic.ufo
+  - Xoan-Bold.ufo
+  - Xoan-BoldItalic.ufo
+  - XoanNetDut-Regular.ufo
+  - XoanNetDut-Italic.ufo
+outputDir: "../fonts"
+buildVariable: false
+buildStatic: true
+buildTTF: true
+buildOTF: false
+buildWebfont: false
+autohintTTF: false
