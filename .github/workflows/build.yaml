@@ -1,0 +1,85 @@
+# Build static TrueType fonts from UFO sources with gftools builder,
+# then check the built fonts with Font Bakery (googlefonts profile).
+# Build failures fail the workflow; Font Bakery FAIL results currently only report.
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build fonts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build fonts with gftools builder
+        run: gftools builder sources/config.yaml
+
+      - name: List built fonts
+        run: ls -l fonts/ttf
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fonts
+          path: fonts/ttf/
+
+  fontbakery:
+    name: Font Bakery (${{ matrix.family }})
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Remove checked-in TTFs before downloading build artifact
+        run: rm -rf fonts/ttf
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: fonts
+          path: fonts/ttf/
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run check-googlefonts
+        run: |
+          mkdir -p out
+          set +e
+          fontbakery check-googlefonts \
+            --loglevel WARN \
+            --succinct \
+            --full-lists \
+            --ghmarkdown out/${{ matrix.family }}.md \
+            --html out/${{ matrix.family }}.html \
+            --json out/${{ matrix.family }}.json \
+            fonts/ttf/${{ matrix.family }}-*.ttf
+          echo "Font Bakery exit code: $?"
+          cat out/${{ matrix.family }}.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fontbakery-${{ matrix.family }}
+          path: out/
