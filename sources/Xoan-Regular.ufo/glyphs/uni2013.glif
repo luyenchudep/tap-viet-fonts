@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni2013" format="2">
+	<advance width="435"/>
+	<unicode hex="2013"/>
+	<outline>
+		<contour>
+			<point x="377" y="166"/>
+			<point x="366" y="167"/>
+			<point x="353" y="167" type="curve" smooth="yes"/>
+			<point x="337" y="167"/>
+			<point x="317" y="166"/>
+			<point x="308" y="166" type="curve" smooth="yes"/>
+			<point x="132" y="165" type="line" smooth="yes"/>
+			<point x="125" y="165"/>
+			<point x="105" y="166"/>
+			<point x="88" y="166" type="curve" smooth="yes"/>
+			<point x="72" y="166"/>
+			<point x="57" y="165"/>
+			<point x="53" y="163" type="curve"/>
+			<point x="52" y="159" type="line"/>
+			<point x="55" y="154"/>
+			<point x="66" y="153"/>
+			<point x="78" y="153" type="curve" smooth="yes"/>
+			<point x="88" y="153"/>
+			<point x="98" y="154"/>
+			<point x="104" y="154" type="curve" smooth="yes"/>
+			<point x="255" y="155" type="line" smooth="yes"/>
+			<point x="353" y="155" type="line" smooth="yes"/>
+			<point x="357" y="155"/>
+			<point x="363" y="154"/>
+			<point x="368" y="154" type="curve" smooth="yes"/>
+			<point x="377" y="154"/>
+			<point x="384" y="156"/>
+			<point x="382" y="164" type="curve"/>
+		</contour>
+	</outline>
+</glyph>
