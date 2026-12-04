@@ -1,0 +1,51 @@
+# Check the fonts in fonts/ttf with Font Bakery (googlefonts profile).
+# For now the job only reports: FAIL results do not fail the workflow.
+# Once the build moves to gftools builder, this check becomes strict.
+name: Font Bakery
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fontbakery:
+    name: ${{ matrix.family }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Font Bakery
+        run: pip install "fontbakery[googlefonts]"
+
+      - name: Run check-googlefonts
+        run: |
+          mkdir -p out
+          set +e
+          fontbakery check-googlefonts \
+            --loglevel WARN \
+            --succinct \
+            --ghmarkdown out/${{ matrix.family }}.md \
+            --html out/${{ matrix.family }}.html \
+            --json out/${{ matrix.family }}.json \
+            fonts/ttf/${{ matrix.family }}-*.ttf
+          echo "Font Bakery exit code: $?"
+          cat out/${{ matrix.family }}.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fontbakery-${{ matrix.family }}
+          path: out/
