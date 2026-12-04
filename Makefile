@@ -8,17 +8,19 @@ FAMILIES := SaoMaiTapViet SaoMaiTapVietNetDut Xoan XoanNetDut
 build:
 	gftools builder sources/config.yaml
 
-# Tạo môi trường ảo Python tại venv/ và cài các gói trong requirements.txt
+# Tạo hai môi trường ảo: venv/ để dựng (gftools), venv-test/ để kiểm (Font Bakery); tách riêng vì hai gói đòi bản glyphsets khác nhau
 venv:
 	python3 -m venv venv
 	venv/bin/pip install -r requirements.txt
+	python3 -m venv venv-test
+	venv-test/bin/pip install -r requirements-test.txt
 
 # Chạy Font Bakery (hồ sơ googlefonts) cho từng họ font, ghi báo cáo vào out/fontbakery/
 test:
 	mkdir -p out/fontbakery
 	@for family in $(FAMILIES); do \
 		echo "=== Font Bakery: $$family ==="; \
-		fontbakery check-googlefonts \
+		venv-test/bin/fontbakery check-googlefonts \
 			--loglevel WARN \
 			--succinct \
 			--full-lists \
@@ -30,4 +32,4 @@ test:
 
 # Xóa thư mục báo cáo out/ và môi trường ảo venv/
 clean:
-	rm -rf out venv
+	rm -rf out venv venv-test
