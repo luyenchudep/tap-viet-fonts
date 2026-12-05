@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mẫu font Tập Viết — Sao Mai &amp; Xoan</title>
 <style>
-  /* Họ Sao Mai Tập Viết (nét đều: Regular, Italic, Bold) */
+  /* Họ Sao Mai Tập Viết (nét đều: Regular, Italic, Bold, Bold Italic) */
   @font-face {
     font-family: 'Sao Mai Tap Viet';
     src: url('../fonts/ttf/SaoMaiTapViet-Regular.ttf') format('truetype');
@@ -27,6 +27,13 @@
     font-style: normal;
     font-display: swap;
   }
+  @font-face {
+    font-family: 'Sao Mai Tap Viet';
+    src: url('../fonts/ttf/SaoMaiTapViet-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+  }
 
   /* Họ Sao Mai Tập Viết Nét Đứt (để tô: Regular, Italic) */
   @font-face {
@@ -44,7 +51,7 @@
     font-display: swap;
   }
 
-  /* Họ Xoan (thanh đậm: Regular, Italic, Bold) */
+  /* Họ Xoan (thanh đậm: Regular, Italic, Bold, Bold Italic) */
   @font-face {
     font-family: 'Xoan';
     src: url('../fonts/ttf/Xoan-Regular.ttf') format('truetype');
@@ -64,6 +71,13 @@
     src: url('../fonts/ttf/Xoan-Bold.ttf') format('truetype');
     font-weight: 700;
     font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: 'Xoan';
+    src: url('../fonts/ttf/Xoan-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
     font-display: swap;
   }
 
@@ -420,6 +434,11 @@
     font-style: normal;
   }
 
+  .sty-bita {
+    font-weight: 700;
+    font-style: italic;
+  }
+
   .measure-box {
     position: fixed;
     top: -9999px;
@@ -482,14 +501,14 @@
 <div class="wrap">
   <header class="hero">
     <h1>Mẫu font Tập Viết — Sao Mai &amp; Xoan</h1>
-    <p>Gồm hai họ font chữ viết tiểu học tiếng Việt theo Quyết định 31/2002/QĐ-BGD&amp;ĐT — <strong>Sao Mai Tap Viet</strong> (nét đều) và <strong>Xoan</strong> (thanh đậm), mỗi họ đủ ba kiểu <strong>Regular</strong> (đứng), <strong>Italic</strong> (nghiêng 15° qua phải), <strong>Bold</strong> (đậm), kèm hai họ nét đứt để tô <strong>Sao Mai Tap Viet Net Dut</strong> và <strong>Xoan Net Dut</strong> (đủ <strong>Regular</strong> và <strong>Italic</strong> — tổng cộng 10 file).</p>
+    <p>Gồm hai họ font chữ viết tiểu học tiếng Việt theo Quyết định 31/2002/QĐ-BGD&amp;ĐT — <strong>Sao Mai Tap Viet</strong> (nét đều) và <strong>Xoan</strong> (thanh đậm), mỗi họ đủ bốn kiểu <strong>Regular</strong> (đứng), <strong>Italic</strong> (nghiêng 15° qua phải), <strong>Bold</strong> (đậm), <strong>Bold Italic</strong> (đậm nghiêng 15° qua phải), kèm hai họ nét đứt để tô <strong>Sao Mai Tap Viet Net Dut</strong> và <strong>Xoan Net Dut</strong> (đủ <strong>Regular</strong> và <strong>Italic</strong> — tổng cộng 12 file).</p>
     <div class="hero-links">
       <a href="../README.vi.md">Hướng dẫn cài đặt &amp; soạn phiếu</a>
       <a href="../OFL.txt">Giấy phép SIL OFL 1.1</a>
       <a href="https://luyenchudep.github.io/" target="_blank" rel="noopener">Mở ứng dụng Tập viết (chữ nối, Xem viết chậm, tập viết PDF)</a>
     </div>
     <div id="fontWarn" class="font-warn" role="alert">
-      Chưa nạp được đủ 10 file font. Trang này nằm trong thư mục <code>documentation/</code> và cần đủ 10 file <code>.ttf</code> trong thư mục <code>fonts/ttf/</code> bên cạnh: <code>SaoMaiTapViet-Regular.ttf</code>, <code>SaoMaiTapViet-Italic.ttf</code>, <code>SaoMaiTapViet-Bold.ttf</code>, <code>SaoMaiTapVietNetDut-Regular.ttf</code>, <code>SaoMaiTapVietNetDut-Italic.ttf</code>, <code>Xoan-Regular.ttf</code>, <code>Xoan-Italic.ttf</code>, <code>Xoan-Bold.ttf</code>, <code>XoanNetDut-Regular.ttf</code> và <code>XoanNetDut-Italic.ttf</code>.
+      Chưa nạp được đủ 12 file font. Trang này nằm trong thư mục <code>documentation/</code> và cần đủ 12 file <code>.ttf</code> trong thư mục <code>fonts/ttf/</code> bên cạnh: <code>SaoMaiTapViet-Regular.ttf</code>, <code>SaoMaiTapViet-Italic.ttf</code>, <code>SaoMaiTapViet-Bold.ttf</code>, <code>SaoMaiTapViet-BoldItalic.ttf</code>, <code>SaoMaiTapVietNetDut-Regular.ttf</code>, <code>SaoMaiTapVietNetDut-Italic.ttf</code>, <code>Xoan-Regular.ttf</code>, <code>Xoan-Italic.ttf</code>, <code>Xoan-Bold.ttf</code>, <code>Xoan-BoldItalic.ttf</code>, <code>XoanNetDut-Regular.ttf</code> và <code>XoanNetDut-Italic.ttf</code>.
     </div>
   </header>
 
@@ -526,15 +545,16 @@
         <button type="button" class="btn on" data-sty="reg">Regular</button>
         <button type="button" class="btn" data-sty="ita">Italic</button>
         <button type="button" class="btn" data-sty="bld">Bold</button>
+        <button type="button" class="btn" data-sty="bita">Bold Italic</button>
       </div>
     </div>
   </div>
 
-  <!-- 1. Ô gõ thử chữ dùng chung cho cả 10 kiểu font -->
+  <!-- 1. Ô gõ thử chữ dùng chung cho cả 12 kiểu font -->
   <section class="card">
     <div class="card-head">
       <h2>Gõ thử chữ</h2>
-      <span class="card-note">Gõ một lần để đối chiếu ngay cả 10 file font (2 họ × 3 kiểu nét liền + 2 họ × 2 kiểu nét đứt, tắt giả lập nghiêng/đậm của trình duyệt)</span>
+      <span class="card-note">Gõ một lần để đối chiếu ngay cả 12 file font (2 họ × 4 kiểu nét liền + 2 họ × 2 kiểu nét đứt, tắt giả lập nghiêng/đậm của trình duyệt)</span>
     </div>
     <textarea id="tryInput" class="try-input" aria-label="Ô gõ thử chữ">Bé tập viết chữ đẹp.
 Hòa bình, khỏe mạnh, thủy chung — kỷ niệm ngày khai trường!</textarea>
@@ -552,6 +572,10 @@ Hòa bình, khỏe mạnh, thủy chung — kỷ niệm ngày khai trường!</t
       <div class="variant">
         <span class="variant-tag">Sao Mai Tap Viet — Bold (đứng, đậm, nét 0,16)</span>
         <div class="oli-box font-sm sty-bld try-out"></div>
+      </div>
+      <div class="variant">
+        <span class="variant-tag">Sao Mai Tap Viet — Bold Italic (đậm nghiêng 15° qua phải, nét 0,16)</span>
+        <div class="oli-box font-sm sty-bita try-out"></div>
       </div>
       <div class="variant">
         <span class="variant-tag">Sao Mai Tap Viet Net Dut — Regular (nét đứt để tô, đứng)</span>
@@ -578,6 +602,10 @@ Hòa bình, khỏe mạnh, thủy chung — kỷ niệm ngày khai trường!</t
         <div class="oli-box font-lg sty-bld try-out"></div>
       </div>
       <div class="variant">
+        <span class="variant-tag">Xoan — Bold Italic (đậm nghiêng 15° qua phải: W_MAX 0,21 / W_MIN 0,05)</span>
+        <div class="oli-box font-lg sty-bita try-out"></div>
+      </div>
+      <div class="variant">
         <span class="variant-tag">Xoan Net Dut — Regular (nét đứt thanh đậm để tô, đứng)</span>
         <div class="oli-box font-lg-dut sty-reg try-out"></div>
       </div>
@@ -588,11 +616,11 @@ Hòa bình, khỏe mạnh, thủy chung — kỷ niệm ngày khai trường!</t
     </div>
   </section>
 
-  <!-- 2. Các dòng mẫu tiếng Việt đủ dấu trên đủ 10 kiểu font -->
+  <!-- 2. Các dòng mẫu tiếng Việt đủ dấu trên đủ 12 kiểu font -->
   <section class="card">
     <div class="card-head">
       <h2>Các dòng mẫu tiếng Việt đủ dấu</h2>
-      <span class="card-note">Đủ 5 dấu thanh, chữ hoa hai tầng dấu, chấm chữ i, dấu nặng, chữ số và dấu câu trên cả 10 kiểu font</span>
+      <span class="card-note">Đủ 5 dấu thanh, chữ hoa hai tầng dấu, chấm chữ i, dấu nặng, chữ số và dấu câu trên cả 12 kiểu font</span>
     </div>
 
     <div class="family-block">
@@ -608,6 +636,10 @@ Hòa bình, khỏe mạnh, thủy chung — kỷ niệm ngày khai trường!</t
       <div class="variant">
         <span class="variant-tag">Sao Mai Tap Viet — Bold</span>
         <div class="oli-box font-sm sty-bld sample-lines"></div>
+      </div>
+      <div class="variant">
+        <span class="variant-tag">Sao Mai Tap Viet — Bold Italic</span>
+        <div class="oli-box font-sm sty-bita sample-lines"></div>
       </div>
       <div class="variant">
         <span class="variant-tag">Sao Mai Tap Viet Net Dut — Regular</span>
@@ -632,6 +664,10 @@ Hòa bình, khỏe mạnh, thủy chung — kỷ niệm ngày khai trường!</t
       <div class="variant">
         <span class="variant-tag">Xoan — Bold</span>
         <div class="oli-box font-lg sty-bld sample-lines"></div>
+      </div>
+      <div class="variant">
+        <span class="variant-tag">Xoan — Bold Italic</span>
+        <div class="oli-box font-lg sty-bita sample-lines"></div>
       </div>
       <div class="variant">
         <span class="variant-tag">Xoan Net Dut — Regular</span>
@@ -777,7 +813,8 @@ U Ù Ú Ủ Ũ Ụ   Ư Ừ Ứ Ử Ữ Ự   Y Ỳ Ý Ỷ Ỹ Ỵ</div>
   var TEN_KIEU = {
     reg: 'Regular',
     ita: 'Italic',
-    bld: 'Bold'
+    bld: 'Bold',
+    bita: 'Bold Italic'
   };
   var LA_NET_DUT = {
     'sm-dut': true,
@@ -812,20 +849,20 @@ U Ù Ú Ủ Ũ Ụ   Ư Ừ Ứ Ử Ữ Ự   Y Ỳ Ý Ỷ Ỹ Ỵ</div>
 
   function applyRefFace() {
     var isDut = !!LA_NET_DUT[curFam];
-    if (isDut && curSty === 'bld') {
-      curSty = 'reg';
+    if (isDut && (curSty === 'bld' || curSty === 'bita')) {
+      curSty = curSty === 'bita' ? 'ita' : 'reg';
     }
     for (var i = 0; i < famBtns.length; i++) {
       famBtns[i].classList.toggle('on', famBtns[i].getAttribute('data-fam') === curFam);
     }
     for (var j = 0; j < styBtns.length; j++) {
       var st = styBtns[j].getAttribute('data-sty');
-      styBtns[j].disabled = (isDut && st === 'bld');
+      styBtns[j].disabled = (isDut && (st === 'bld' || st === 'bita'));
       styBtns[j].classList.toggle('on', st === curSty);
     }
     var famCls = 'font-' + curFam;
     var styCls = 'sty-' + curSty;
-    var dutSty = curSty === 'ita' ? 'ita' : 'reg';
+    var dutSty = (curSty === 'ita' || curSty === 'bita') ? 'ita' : 'reg';
     var dutStyCls = 'sty-' + dutSty;
     for (var k = 0; k < refBoxes.length; k++) {
       refBoxes[k].className = 'oli-box ' + famCls + ' ' + styCls + ' ref-box';
@@ -915,7 +952,7 @@ U Ù Ú Ủ Ũ Ụ   Ư Ừ Ứ Ử Ữ Ự   Y Ỳ Ý Ỷ Ỹ Ỵ</div>
         }
       });
       if (loi.length) {
-        fontWarn.innerHTML = 'Chưa nạp được ' + loi.length + ' kiểu font: <strong>' + loi.join(', ') + '</strong>. Trang này nằm trong thư mục <code>documentation/</code> và cần đủ 10 file <code>.ttf</code> trong thư mục <code>fonts/ttf/</code> bên cạnh.';
+        fontWarn.innerHTML = 'Chưa nạp được ' + loi.length + ' kiểu font: <strong>' + loi.join(', ') + '</strong>. Trang này nằm trong thư mục <code>documentation/</code> và cần đủ 12 file <code>.ttf</code> trong thư mục <code>fonts/ttf/</code> bên cạnh.';
         fontWarn.classList.add('show');
       }
     });

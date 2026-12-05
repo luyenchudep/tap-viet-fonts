@@ -4,32 +4,34 @@
 
 Bộ font chữ tiểu học tiếng Việt miễn phí, dựng theo mẫu chữ viết trong trường tiểu học (Quyết định 31/2002/QĐ-BGD&ĐT). Phụ huynh và giáo viên có thể cài lên máy để soạn phiếu tập viết, thẻ chữ, giáo án hay bài tập trong Microsoft Word, LibreOffice, PowerPoint, Canva…
 
-Bộ font gồm **hai họ chữ** (mỗi họ có đủ **Regular**, **Italic** nghiêng 15°, **Bold** và một **họ nét đứt để tô** đi kèm gồm **Regular** và **Italic** — tổng cộng **10 file**):
+Bộ font gồm **hai họ chữ** (mỗi họ có đủ **Regular**, **Italic** nghiêng 15°, **Bold**, **Bold Italic** đậm nghiêng 15° và một **họ nét đứt để tô** đi kèm gồm **Regular** và **Italic** — tổng cộng **12 file**):
 
 - **Sao Mai Tap Viet** (nét đều): phù hợp cho học sinh mới làm quen mặt chữ và tập viết cơ bản.
 - **Xoan** (thanh đậm): nét kéo xuống đậm, nét đưa lên và nét ngang mảnh — phù hợp cho luyện chữ đẹp, phiếu bài tập nâng cao và trình bày giáo án.
 
 > **Lưu ý về phiên bản hiện tại:** Cả hai họ font ở bản này đều là **chữ rời** (các chữ cái đứng cạnh nhau, chưa tự nối nét trong cùng một tiếng); **phần nối chữ tự động sẽ được bổ sung ở bản sau**.
 
-### Danh sách đủ 10 file font
+### Danh sách đủ 12 file font
 
-#### 1. Họ Sao Mai (nét đều — 5 file)
+#### 1. Họ Sao Mai (nét đều — 6 file)
 
 | File | Tên font trong ứng dụng | Kiểu | Công dụng |
 |---|---|---|---|
 | `SaoMaiTapViet-Regular.ttf` | **Sao Mai Tap Viet** | Regular (đứng) | Nét liền đứng, dùng cho chữ mẫu, tiêu đề, dòng nhìn chép |
 | `SaoMaiTapViet-Italic.ttf` | **Sao Mai Tap Viet** | Italic (nghiêng 15°) | Nét liền nghiêng 15° qua phải |
 | `SaoMaiTapViet-Bold.ttf` | **Sao Mai Tap Viet** | Bold (đậm) | Nét liền đứng đậm, dùng cho tiêu đề, nhấn mạnh |
+| `SaoMaiTapViet-BoldItalic.ttf` | **Sao Mai Tap Viet** | Bold Italic (đậm nghiêng 15°) | Nét liền đậm nghiêng 15° qua phải, dùng cho tiêu đề, nhấn mạnh |
 | `SaoMaiTapVietNetDut-Regular.ttf` | **Sao Mai Tap Viet Net Dut** | Regular (đứng) | Nét đứt đứng để bé tô theo |
 | `SaoMaiTapVietNetDut-Italic.ttf` | **Sao Mai Tap Viet Net Dut** | Italic (nghiêng 15°) | Nét đứt nghiêng 15° qua phải để bé tô chữ nghiêng |
 
-#### 2. Họ Xoan (thanh đậm — 5 file)
+#### 2. Họ Xoan (thanh đậm — 6 file)
 
 | File | Tên font trong ứng dụng | Kiểu | Công dụng |
 |---|---|---|---|
 | `Xoan-Regular.ttf` | **Xoan** | Regular (đứng) | Nét thanh đậm đứng, dùng cho chữ mẫu, giáo án, phiếu tập viết |
 | `Xoan-Italic.ttf` | **Xoan** | Italic (nghiêng 15°) | Nét thanh đậm nghiêng 15° qua phải |
 | `Xoan-Bold.ttf` | **Xoan** | Bold (đậm) | Nét thanh đậm đứng tăng độ dày cho tiêu đề, nhấn mạnh |
+| `Xoan-BoldItalic.ttf` | **Xoan** | Bold Italic (đậm nghiêng 15°) | Nét thanh đậm nghiêng 15° qua phải tăng độ dày cho tiêu đề, nhấn mạnh |
 | `XoanNetDut-Regular.ttf` | **Xoan Net Dut** | Regular (đứng) | Nét đứt thanh đậm đứng (nét xuống vẫn đậm hơn nét lên) để tô theo |
 | `XoanNetDut-Italic.ttf` | **Xoan Net Dut** | Italic (nghiêng 15°) | Nét đứt thanh đậm nghiêng 15° qua phải để tô theo |
 
@@ -39,10 +41,10 @@ Bộ font gồm **hai họ chữ** (mỗi họ có đủ **Regular**, **Italic**
 
 ## Tải font ở đâu
 
-Bạn có thể tải bộ 10 file font theo một trong hai cách:
+Bạn có thể tải bộ 12 file font theo một trong hai cách:
 
 1. **Mục Releases (nên chọn cách này):** vào trang [Releases](https://github.com/luyenchudep/tap-viet-fonts/releases) của dự án để tải gói font mới nhất rồi giải nén file `.zip` trước khi cài.
-2. **Thư mục `fonts/ttf/` của kho mã nguồn:** mở thư mục [`fonts/ttf/`](fonts/ttf/), bấm vào từng file `.ttf` muốn dùng rồi bấm nút tải về (Download raw file). Nên tải đủ các file cùng một họ (VD cả 3 file `Xoan-Regular.ttf`, `Xoan-Italic.ttf`, `Xoan-Bold.ttf`) để nút **B**, **I** hoạt động đúng.
+2. **Thư mục `fonts/ttf/` của kho mã nguồn:** mở thư mục [`fonts/ttf/`](fonts/ttf/), bấm vào từng file `.ttf` muốn dùng rồi bấm nút tải về (Download raw file). Nên tải đủ các file cùng một họ (VD cả 4 file `Xoan-Regular.ttf`, `Xoan-Italic.ttf`, `Xoan-Bold.ttf`, `Xoan-BoldItalic.ttf`) để nút **B**, **I** hoạt động đúng.
 
 ---
 
@@ -62,18 +64,18 @@ Nói ngắn gọn, bạn được:
 
 ## Cách cài đặt từng bước
 
-Nếu bạn tải về dưới dạng file `.zip`, hãy **giải nén** trước để lấy đủ 10 file `.ttf`.
+Nếu bạn tải về dưới dạng file `.zip`, hãy **giải nén** trước để lấy đủ 12 file `.ttf`.
 
 ### Windows (Windows 10 và Windows 11)
 
 **Cách 1 (nhanh nhất):**
-1. Mở thư mục chứa các file `.ttf`, bấm `Ctrl+A` để chọn cả 10 file (hoặc chọn riêng các file của họ muốn cài).
+1. Mở thư mục chứa các file `.ttf`, bấm `Ctrl+A` để chọn cả 12 file (hoặc chọn riêng các file của họ muốn cài).
 2. Nhấp chuột phải lên các file đã chọn → chọn **Install** (Cài đặt). Nếu máy có nhiều tài khoản dùng chung thì chọn **Install for all users** (Cài đặt cho mọi người dùng).
    *(Bạn cũng có thể nhấp đúp vào từng file rồi bấm nút **Install** ở góc trên cửa sổ xem trước.)*
 
 **Cách 2 (qua Cài đặt):**
 1. Mở **Settings → Personalization → Fonts** (Cài đặt → Cá nhân hóa → Phông chữ).
-2. Kéo thả cả 10 file `.ttf` vào ô **Add fonts** (hoặc kéo thả trực tiếp vào thư mục `C:\Windows\Fonts`).
+2. Kéo thả cả 12 file `.ttf` vào ô **Add fonts** (hoặc kéo thả trực tiếp vào thư mục `C:\Windows\Fonts`).
 
 Sau khi cài xong, đóng rồi mở lại Word hoặc ứng dụng soạn thảo để font mới hiện trong danh sách.
 
@@ -81,7 +83,7 @@ Sau khi cài xong, đóng rồi mở lại Word hoặc ứng dụng soạn thả
 
 1. Chọn các file `.ttf` muốn cài trong Finder rồi nhấp đúp (hoặc kéo thả thẳng vào ứng dụng **Font Book** / Sổ Phông chữ).
 2. Trong cửa sổ **Font Book**, bấm **Install** (Cài đặt).
-   *(Hoặc mở sẵn **Font Book**, bấm dấu **+** trên thanh công cụ rồi chọn tất cả 10 file `.ttf`.)*
+   *(Hoặc mở sẵn **Font Book**, bấm dấu **+** trên thanh công cụ rồi chọn tất cả 12 file `.ttf`.)*
 3. Nếu ứng dụng soạn thảo đang mở, đóng rồi mở lại để nhận font mới.
 
 ### Điện thoại và máy tính bảng
@@ -102,13 +104,13 @@ Android không có mục cài font dùng chung cho mọi ứng dụng soạn th�
 
 ### Microsoft Word
 
-1. **Chọn họ font:** khi cài đủ 10 file, danh sách font trong Word tự gộp gọn thành **4 tên họ** chứ không hiện rời rạc 10 tên:
+1. **Chọn họ font:** khi cài đủ 12 file, danh sách font trong Word tự gộp gọn thành **4 tên họ** chứ không hiện rời rạc 12 tên:
    - **Sao Mai Tap Viet** (nét đều, nét liền)
    - **Sao Mai Tap Viet Net Dut** (nét đều, nét đứt để tô)
    - **Xoan** (thanh đậm, nét liền)
    - **Xoan Net Dut** (thanh đậm, nét đứt để tô)
 2. **Gọi kiểu Bold và Italic bằng nút B, I:**
-   - Với **Sao Mai Tap Viet** và **Xoan**: bôi đen đoạn chữ rồi bấm nút **B** (`Ctrl+B` trên Windows / `Cmd+B` trên macOS) để chuyển sang bản đậm **Bold** thật, hoặc bấm nút **I** (`Ctrl+I` / `Cmd+I`) để chuyển sang bản nghiêng 15° **Italic** thật. *(Bộ font không có file riêng cho kiểu vừa đậm vừa nghiêng; nếu bấm cùng lúc cả **B** và **I**, Word sẽ tự kéo nghiêng bản Bold.)*
+   - Với **Sao Mai Tap Viet** và **Xoan**: bôi đen đoạn chữ rồi bấm nút **B** (`Ctrl+B` trên Windows / `Cmd+B` trên macOS) để chuyển sang bản đậm **Bold** thật, bấm nút **I** (`Ctrl+I` / `Cmd+I`) để chuyển sang bản nghiêng 15° **Italic** thật, hoặc bấm cùng lúc cả **B** và **I** để dùng bản đậm nghiêng 15° **Bold Italic** thật.
    - Với **Sao Mai Tap Viet Net Dut** và **Xoan Net Dut**: có đủ bản đứng (**Regular**) và bản nghiêng 15° (**Italic**), nên bạn chỉ cần bấm nút **I** (`Ctrl+I` / `Cmd+I`) để chuyển sang dòng tô nghiêng 15°. Hai họ nét đứt không có bản Bold (tránh bấm nút **B** kẻo Word tự tô dày giả làm nhòe nét đứt).
 3. **Chỉnh giãn dòng cho hợp chữ cao:** chữ tiểu học có nét khuyết trên, chữ hoa cao gấp 2,5 lần thân chữ thường, và dấu thanh đặt trên chữ hoa có dấu mũ (như Ầ, Ể, Ỗ) lên tới khoảng 3,6 lần thân chữ. Vì vậy khoảng cách dòng tự nhiên của font lớn hơn font văn bản thường.
    - Nên để giãn dòng ở **Single** (Đơn), **Multiple** (Nhiều) hoặc **At least** (Ít nhất) trong hộp thoại **Paragraph → Line spacing**.
@@ -121,8 +123,8 @@ Tính năng tải font riêng áp dụng cho **Canva Pro**, **Canva cho Giáo d�
 1. Mở Canva trên trình duyệt máy tính → vào mục **Thương hiệu (Brand)** → mở **Bộ nhận diện thương hiệu (Brand Kit)**.
 2. Kéo tới mục phông chữ → bấm **Tải phông chữ lên (Upload a font)**.
 3. **Tải đủ các file `.ttf` của cùng một họ** và xác nhận bản quyền (font dùng giấy phép mở OFL 1.1 nên hoàn toàn hợp lệ):
-   - Tải cả 3 file `SaoMaiTapViet-{Regular,Italic,Bold}.ttf` cho họ **Sao Mai Tap Viet**, và cả 2 file `SaoMaiTapVietNetDut-{Regular,Italic}.ttf` cho họ **Sao Mai Tap Viet Net Dut**.
-   - Tải cả 3 file `Xoan-{Regular,Italic,Bold}.ttf` cho họ **Xoan**, và cả 2 file `XoanNetDut-{Regular,Italic}.ttf` cho họ **Xoan Net Dut**.
+   - Tải cả 4 file `SaoMaiTapViet-{Regular,Italic,Bold,BoldItalic}.ttf` cho họ **Sao Mai Tap Viet**, và cả 2 file `SaoMaiTapVietNetDut-{Regular,Italic}.ttf` cho họ **Sao Mai Tap Viet Net Dut**.
+   - Tải cả 4 file `Xoan-{Regular,Italic,Bold,BoldItalic}.ttf` cho họ **Xoan**, và cả 2 file `XoanNetDut-{Regular,Italic}.ttf` cho họ **Xoan Net Dut**.
    *(Tải đủ các file cùng họ giúp Canva gom chung một nhóm và nút **B**, **I** gọi đúng bản thiết kế thật thay vì tự giả lập.)*
 4. Khi soạn thiết kế, chọn tên họ tương ứng trong nhóm phông đã tải lên. Font sẽ tự đồng bộ sang ứng dụng Canva trên điện thoại và máy tính bảng.
 
@@ -145,7 +147,7 @@ Trong tập viết 4 ô li tiểu học, mỗi ô li vuông có cạnh chuẩn *
 - **Cỡ Thường (cỡ vừa, lớp 1):** thân chữ thường (`o, a, n…`) cao **2 ô li = 4 mm**.
 - **Cỡ Nhỏ (cuối lớp 1 trở lên):** thân chữ thường cao **1 ô li = 2 mm**.
 
-Cả 10 file font thuộc hai họ **Sao Mai** và **Xoan** đều được dựng đồng nhất với `unitsPerEm = 1000` và thân chữ thường cao `320` đơn vị (`0,32 em`). Vì `1 pt ≈ 0,3528 mm`, cỡ chữ cần đặt trong Word / LibreOffice là:
+Cả 12 file font thuộc hai họ **Sao Mai** và **Xoan** đều được dựng đồng nhất với `unitsPerEm = 1000` và thân chữ thường cao `320` đơn vị (`0,32 em`). Vì `1 pt ≈ 0,3528 mm`, cỡ chữ cần đặt trong Word / LibreOffice là:
 
 | Cỡ chữ tập viết | Chiều cao thân chữ | Công thức tính | Cỡ chữ đặt trong Word |
 |---|---|---|---|
@@ -173,7 +175,7 @@ Cả 10 file font thuộc hai họ **Sao Mai** và **Xoan** đều được dự
 
 ## Giới hạn hiện có và góp ý
 
-Cả 10 file font hiện có chung bộ ký tự đầy đủ:
+Cả 12 file font hiện có chung bộ ký tự đầy đủ:
 - Đủ **29 chữ thường** và **29 chữ hoa** trong bảng chữ cái tiếng Việt.
 - Đủ **10 chữ số** (`0` tới `9`).
 - Đủ tất cả các **nguyên âm có dấu thanh** (cả thường và hoa) và dấu cách.
@@ -183,7 +185,7 @@ Cả 10 file font hiện có chung bộ ký tự đầy đủ:
 
 Những điểm chưa có ở bản hiện tại:
 - **Chữ rời:** các chữ cái đứng cạnh nhau, chưa tự nối nét trong cùng một tiếng. Phần **nối chữ tự động** sẽ được phát triển ở bản sau.
-- **Chưa có kiểu Bold Italic** (vừa đậm vừa nghiêng); hai họ nét đứt chỉ gồm Regular và Italic (không có Bold).
+- **Hai họ nét đứt** chỉ gồm Regular và Italic (không có Bold hay Bold Italic).
 - **Ký tự ngoài tiếng Việt và tiếng Anh** (VD chữ có dấu của tiếng Pháp, tiếng Đức) chưa có: máy tính sẽ tự mượn font khác để hiện.
 
 Nếu bạn thấy chữ nào chưa cân đối, nét đứt hay dấu thanh chưa vừa mắt, hoặc muốn đề xuất thêm ký tự, rất mong bạn để lại góp ý tại mục [Issues](https://github.com/luyenchudep/tap-viet-fonts/issues).
