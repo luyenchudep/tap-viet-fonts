@@ -40,12 +40,11 @@ You can also open [`documentation/mau.html`](documentation/mau.html) locally in 
 
 ## Character set
 
-Each font currently contains 240 glyphs:
+Each font contains 432 glyphs with full Google Fonts **GF Latin Core** coverage (version 1.000):
 
-- Full Vietnamese coverage, supporting both precomposed characters (NFC) and combining marks (NFD via the `ccmp` OpenType feature).
-- Basic Latin letters (`a–z`, `A–Z`), digits (`0–9`), and common punctuation and symbols.
-
-Full GF Latin Core coverage is planned.
+- Full Vietnamese coverage and accented letters for most European Latin-script languages (French, German, Spanish, Portuguese, Italian, Polish, Czech, Turkish, Romanian, Nordic and Baltic languages, and more).
+- Basic Latin letters (`a–z`, `A–Z`), digits (`0–9`), common punctuation, and extended letters and symbols: `ß ẞ Æ æ Œ œ Þ þ ð Ø ø Ł ł`, `« » ‹ › „ ‚ • · ¡ ¿`, `€ £ ¥ ¢ ₫`, `§ ¶ © ® ™ ° × ÷ −`, `ª º`.
+- OpenType shaping (`ccmp` and `locl`): combining-mark input (NFD) composes into precomposed characters alongside NFC, `i` and `j` automatically drop their dot under top accents, and Catalan middle dot (`l·l`, `L·L`) is supported.
 
 ## Building
 
