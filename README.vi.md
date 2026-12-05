@@ -175,18 +175,15 @@ Cả 12 file font thuộc hai họ **Sao Mai** và **Xoan** đều được dự
 
 ## Giới hạn hiện có và góp ý
 
-Cả 12 file font hiện có chung bộ ký tự đầy đủ:
-- Đủ **29 chữ thường** và **29 chữ hoa** trong bảng chữ cái tiếng Việt.
-- Đủ **10 chữ số** (`0` tới `9`).
-- Đủ tất cả các **nguyên âm có dấu thanh** (cả thường và hoa) và dấu cách.
-- Có thêm **f, j, w, z** (thường và hoa) để gõ từ mượn, tên riêng nước ngoài.
-- Có đủ **36 dấu câu và ký hiệu** thường dùng: `. , ; : ! ? - – — ( ) [ ] " ' “ ” ‘ ’ … / \ & @ # % + = * < > _ ~ ^ | $`.
-- **Font Unicode, Việt hóa đầy đủ:** gõ bằng Unikey, EVKey hay bàn phím điện thoại đều được, ở cả kiểu "Unicode dựng sẵn" (NFC) lẫn "Unicode tổ hợp" (NFD — chữ và dấu gõ thành hai ký tự riêng, font tự ghép lại qua bảng `ccmp`). Font khai báo hỗ trợ tiếng Việt với hệ điều hành, nên Word không tự đổi sang font khác ở chữ có dấu.
+Cả 12 file font đều có chung bộ ký tự đầy đủ (432 glyph mỗi file), đạt chuẩn **GF Latin Core** của Google Fonts:
+- Đủ **29 chữ thường** và **29 chữ hoa** trong bảng chữ cái tiếng Việt, tất cả các **nguyên âm có dấu thanh** (cả thường và hoa), **10 chữ số** (`0` tới `9`), các chữ **f, j, w, z** và dấu cách.
+- Đủ **chữ có dấu của phần lớn các tiếng châu Âu** dùng chữ Latin (Pháp, Đức, Tây Ban Nha, Bồ Đào Nha, Ý, Ba Lan, Séc, Thổ Nhĩ Kỳ, Rumani, các nước Bắc Âu, Baltic…).
+- Đủ dấu câu, ký hiệu thông dụng (`. , ; : ! ? - – — ( ) [ ] " ' “ ” ‘ ’ … / \ & @ # % + = * < > _ ~ ^ | $`) cùng các **chữ cái và ký hiệu mở rộng**: `ß ẞ Æ æ Œ œ Þ þ ð Ø ø Ł ł`, `« » ‹ › „ ‚ • · ¡ ¿`, `€ £ ¥ ¢ ₫`, `§ ¶ © ® ™ ° × ÷ −`, `ª º`.
+- **Font Unicode, hỗ trợ tiếng Việt và tính năng OpenType đầy đủ:** gõ bằng Unikey, EVKey hay bàn phím điện thoại đều được, ở cả kiểu "Unicode dựng sẵn" (NFC) lẫn "Unicode tổ hợp" (NFD — chữ và dấu là hai ký tự riêng vẫn hiện đúng chữ dựng sẵn qua bảng `ccmp`). Chữ `i`, `j` tự bỏ chấm khi có dấu đặt phía trên; hỗ trợ chấm giữa tiếng Catalan (`l·l`, `L·L`). Font khai báo hỗ trợ tiếng Việt với hệ điều hành, nên Word không tự đổi sang font khác ở chữ có dấu.
 
 Những điểm chưa có ở bản hiện tại:
 - **Chữ rời:** các chữ cái đứng cạnh nhau, chưa tự nối nét trong cùng một tiếng. Phần **nối chữ tự động** sẽ được phát triển ở bản sau.
 - **Hai họ nét đứt** chỉ gồm Regular và Italic (không có Bold hay Bold Italic).
-- **Ký tự ngoài tiếng Việt và tiếng Anh** (VD chữ có dấu của tiếng Pháp, tiếng Đức) chưa có: máy tính sẽ tự mượn font khác để hiện.
 
 Nếu bạn thấy chữ nào chưa cân đối, nét đứt hay dấu thanh chưa vừa mắt, hoặc muốn đề xuất thêm ký tự, rất mong bạn để lại góp ý tại mục [Issues](https://github.com/luyenchudep/tap-viet-fonts/issues).
 
