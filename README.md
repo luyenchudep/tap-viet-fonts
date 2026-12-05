@@ -4,22 +4,24 @@
 
 Free Vietnamese primary-school handwriting fonts based on the standard letterforms in Decision 31/2002/QD-BGDDT of the Vietnamese Ministry of Education and Training. They are designed for parents and teachers preparing handwriting worksheets, flashcards, lesson plans, and exercises.
 
-The fonts are built from the stroke data of the [Tap viet chu dep](https://luyenchudep.github.io) web application. The current release provides unconnected letterforms; connected cursive joining will be added in a future release.
+The fonts are built from the stroke data of the [Tap viet chu dep](https://luyenchudep.github.io) web application. The current release provides unconnected letterforms; connected cursive joining will be added in a future release. For a fuller overview of the project, see [`documentation/ARTICLE.en_us.html`](documentation/ARTICLE.en_us.html).
 
 ## Font families
 
-The repository includes two main families—**Sao Mai Tap Viet** (monoline) and **Xoan** (thick-and-thin)—each paired with a dashed tracing companion family (10 TrueType files in [`fonts/ttf/`](fonts/ttf/)):
+The repository includes two main families—**Sao Mai Tap Viet** (monoline) and **Xoan** (thick-and-thin)—each paired with a dashed tracing companion family (12 TrueType files in [`fonts/ttf/`](fonts/ttf/)):
 
 | Family | Style | File | Notes |
 |---|---|---|---|
 | **Sao Mai Tap Viet** | Regular | `fonts/ttf/SaoMaiTapViet-Regular.ttf` | Monoline upright |
 | **Sao Mai Tap Viet** | Italic | `fonts/ttf/SaoMaiTapViet-Italic.ttf` | Monoline, 15° slant |
 | **Sao Mai Tap Viet** | Bold | `fonts/ttf/SaoMaiTapViet-Bold.ttf` | Monoline bold upright |
+| **Sao Mai Tap Viet** | Bold Italic | `fonts/ttf/SaoMaiTapViet-BoldItalic.ttf` | Monoline bold, 15° slant |
 | **Sao Mai Tap Viet Net Dut** | Regular | `fonts/ttf/SaoMaiTapVietNetDut-Regular.ttf` | Monoline dashed upright for tracing |
 | **Sao Mai Tap Viet Net Dut** | Italic | `fonts/ttf/SaoMaiTapVietNetDut-Italic.ttf` | Monoline dashed, 15° slant, for tracing |
 | **Xoan** | Regular | `fonts/ttf/Xoan-Regular.ttf` | Thick-and-thin upright |
 | **Xoan** | Italic | `fonts/ttf/Xoan-Italic.ttf` | Thick-and-thin, 15° slant |
 | **Xoan** | Bold | `fonts/ttf/Xoan-Bold.ttf` | Thick-and-thin bold upright |
+| **Xoan** | Bold Italic | `fonts/ttf/Xoan-BoldItalic.ttf` | Thick-and-thin bold, 15° slant |
 | **Xoan Net Dut** | Regular | `fonts/ttf/XoanNetDut-Regular.ttf` | Thick-and-thin dashed upright for tracing |
 | **Xoan Net Dut** | Italic | `fonts/ttf/XoanNetDut-Italic.ttf` | Thick-and-thin dashed, 15° slant, for tracing |
 
@@ -30,7 +32,7 @@ The repository includes two main families—**Sao Mai Tap Viet** (monoline) and 
 
 ## Specimen
 
-Preview all 10 styles and test typing on a 4-square primary-school ruling grid in the online specimen:
+Preview all 12 styles and test typing on a 4-square primary-school ruling grid in the online specimen:
 
 https://luyenchudep.github.io/tap-viet-fonts/documentation/mau.html
 
@@ -47,17 +49,7 @@ Full GF Latin Core coverage is planned.
 
 ## Building
 
-The fonts are currently generated from the stroke data in the [Tap viet chu dep](https://github.com/luyenchudep/luyenchudep.github.io/tree/main/tools/font) application repository using `tools/font/sinh-font.js` and `tools/font/sinh-font-vd.js` (Node.js, `opentype.js`, and `clipper-lib`).
-
-With a local clone of the application repository placed alongside a clone of this repository, run from the application repository root:
-
-```sh
-npm install --prefix tools/font
-node tools/font/sinh-font.js --ra ../tap-viet-fonts/fonts/ttf
-node tools/font/sinh-font-vd.js --ra ../tap-viet-fonts/fonts/ttf
-```
-
-A UFO source and a `gftools builder` pipeline are planned (see [`sources/README.md`](sources/README.md)).
+The static TrueType fonts in [`fonts/ttf/`](fonts/ttf/) are built from the UFO sources in [`sources/`](sources/) using `gftools builder` and checked with Font Bakery in CI. See [`sources/README.md`](sources/README.md) for instructions on building locally and regenerating the UFO sources from the application stroke data.
 
 ## License
 
