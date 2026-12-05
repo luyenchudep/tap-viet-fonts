@@ -23,7 +23,7 @@
 	<key>openTypeHheaLineGap</key>
 	<integer>0</integer>
 	<key>openTypeNameDescription</key>
-	<string>Vietnamese primary school handwriting with monoline strokes, following the school model of Decision 31/2002/QD-BGDDT. Built from the stroke data of the Tap viet chu dep app (https://luyenchudep.github.io).</string>
+	<string>Monoline Vietnamese primary school handwriting after Decision 31/2002/QD-BGDDT, built from the stroke data of the Tap viet chu dep app.</string>
 	<key>openTypeNameDesigner</key>
 	<string>The Tap Viet Fonts Project Authors</string>
 	<key>openTypeNameDesignerURL</key>
@@ -53,6 +53,8 @@
 	<integer>-512</integer>
 	<key>openTypeOS2TypoLineGap</key>
 	<integer>0</integer>
+	<key>openTypeOS2VendorID</key>
+	<string>TVFP</string>
 	<key>openTypeOS2WeightClass</key>
 	<integer>400</integer>
 	<key>openTypeOS2WidthClass</key>
@@ -76,9 +78,9 @@
 	<key>unitsPerEm</key>
 	<integer>1000</integer>
 	<key>versionMajor</key>
-	<integer>0</integer>
+	<integer>1</integer>
 	<key>versionMinor</key>
-	<integer>200</integer>
+	<integer>0</integer>
 	<key>xHeight</key>
 	<integer>320</integer>
 </dict>
