@@ -29,6 +29,9 @@ jobs:
       - name: Build fonts with gftools builder
         run: gftools builder sources/config.yaml
 
+      - name: Add STAT tables
+        run: python scripts/add_stat.py fonts/ttf/*.ttf
+
       - name: List built fonts
         run: ls -l fonts/ttf
 

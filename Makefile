@@ -7,6 +7,7 @@ FAMILIES := SaoMaiTapViet SaoMaiTapVietNetDut Xoan XoanNetDut
 # Dựng các file font tĩnh TTF từ UFO bằng gftools builder
 build:
 	gftools builder sources/config.yaml
+	python3 scripts/add_stat.py fonts/ttf/*.ttf
 
 # Tạo hai môi trường ảo: venv/ để dựng (gftools), venv-test/ để kiểm (Font Bakery); tách riêng vì hai gói đòi bản glyphsets khác nhau
 venv:
