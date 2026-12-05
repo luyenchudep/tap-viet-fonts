@@ -4,6 +4,11 @@ languagesystem latn CAT;
 
 @DAU_TREN = [uni0300 uni0301 uni0302 uni0303 uni0304 uni0306 uni0307 uni0308 uni0309 uni030A uni030B uni030C];
 
+lookup tach_cham {
+    sub uni012F by uni0131 uni0328;
+    sub uni1ECB by uni0131 uni0323;
+} tach_cham;
+
 feature ccmp {
     # Chữ + dấu tổ hợp (Unicode dựng sau) thay bằng chữ dựng sẵn
     lookup ghep_dau {
@@ -384,6 +389,9 @@ feature ccmp {
     lookup bo_cham {
         sub [uni0069 uni006A]' @DAU_TREN by [uni0131 uni0237];
     } bo_cham;
+    lookup bo_cham_dau_duoi {
+        sub [uni012F uni1ECB]' lookup tach_cham @DAU_TREN;
+    } bo_cham_dau_duoi;
 } ccmp;
 
 feature locl {
