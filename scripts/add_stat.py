@@ -6,8 +6,8 @@ Usage:
 
 For each font file, this script inspects OS/2.usWeightClass and the italic
 indicators (head.macStyle bit 1 or post.italicAngle != 0), builds a STAT
-table containing the full wght (Weight) and ital (Italic) axes, and writes
-the updated font back to disk.
+table with the wght (Weight) and ital (Italic) axes holding the single
+value that describes that font, and writes the updated font back to disk.
 """
 
 from __future__ import annotations
@@ -26,43 +26,33 @@ ITALIC_MAC_STYLE_BIT = 1 << 1
 ELIDABLE_AXIS_VALUE_NAME = 0x2
 
 
-def build_axes() -> list[dict[str, Any]]:
-    """Return STAT axis definitions for static families (wght + ital)."""
+def build_axes(weight: int, is_italic: bool) -> list[dict[str, Any]]:
+    """Return STAT axis definitions for one static font (wght + ital).
+
+    Static fonts must carry a single axis value per axis, describing the
+    font itself (Font Bakery: STAT_in_statics, opentype/STAT/ital_axis).
+    """
+    if weight >= 700:
+        weight_value: dict[str, Any] = {"value": 700, "name": "Bold"}
+    else:
+        weight_value = {
+            "value": 400,
+            "name": "Regular",
+            "flags": ELIDABLE_AXIS_VALUE_NAME,
+            "linkedValue": 700,
+        }
+    if is_italic:
+        italic_value: dict[str, Any] = {"value": 1, "name": "Italic"}
+    else:
+        italic_value = {
+            "value": 0,
+            "name": "Roman",
+            "flags": ELIDABLE_AXIS_VALUE_NAME,
+            "linkedValue": 1,
+        }
     return [
-        {
-            "tag": "wght",
-            "name": "Weight",
-            "ordering": 0,
-            "values": [
-                {
-                    "value": 400,
-                    "name": "Regular",
-                    "flags": ELIDABLE_AXIS_VALUE_NAME,
-                    "linkedValue": 700,
-                },
-                {
-                    "value": 700,
-                    "name": "Bold",
-                },
-            ],
-        },
-        {
-            "tag": "ital",
-            "name": "Italic",
-            "ordering": 1,
-            "values": [
-                {
-                    "value": 0,
-                    "name": "Roman",
-                    "flags": ELIDABLE_AXIS_VALUE_NAME,
-                    "linkedValue": 1,
-                },
-                {
-                    "value": 1,
-                    "name": "Italic",
-                },
-            ],
-        },
+        {"tag": "wght", "name": "Weight", "ordering": 0, "values": [weight_value]},
+        {"tag": "ital", "name": "Italic", "ordering": 1, "values": [italic_value]},
     ]
 
 
@@ -79,7 +69,7 @@ def add_stat_to_font(font_path: Path) -> tuple[int, bool]:
     with TTFont(font_path, lazy=False) as tt_font:
         weight = int(tt_font["OS/2"].usWeightClass)
         is_italic = is_font_italic(tt_font)
-        buildStatTable(tt_font, build_axes(), elidedFallbackName=2)
+        buildStatTable(tt_font, build_axes(weight, is_italic), elidedFallbackName=2)
         tt_font.save(buffer)
     font_path.write_bytes(buffer.getvalue())
     return weight, is_italic
