@@ -4,6 +4,8 @@
 
 Free Vietnamese primary-school handwriting fonts based on the standard letterforms in Decision 31/2002/QD-BGDDT of the Vietnamese Ministry of Education and Training. They are designed for parents and teachers preparing handwriting worksheets, flashcards, lesson plans, and exercises.
 
+![Xoan, Sao Mai Tap Viet and the dashed tracing style set in Vietnamese](documentation/readme-1.png)
+
 The fonts are built from the stroke data of the [Tap viet chu dep](https://luyenchudep.github.io) web application. The current release provides unconnected letterforms; connected cursive joining will be added in a future release. For a fuller overview of the project, see [`documentation/ARTICLE.en_us.html`](documentation/ARTICLE.en_us.html).
 
 ## Font families
@@ -49,6 +51,17 @@ Each font contains 432 glyphs with full Google Fonts **GF Latin Core** coverage 
 ## Building
 
 The static TrueType fonts in [`fonts/ttf/`](fonts/ttf/) are built from the UFO sources in [`sources/`](sources/) using `gftools builder` and checked with Font Bakery in CI. See [`sources/README.md`](sources/README.md) for instructions on building locally and regenerating the UFO sources from the application stroke data.
+
+## Changelog
+
+- **1.000 (5 December 2026):** first complete release. 12 static styles built from UFO sources, GF Latin Core coverage, Bold Italic styles added to both main families.
+- **0.200 (5 December 2026):** fonts moved from the web application to this repository; corrected copyright string and vertical metrics.
+
+## Acknowledgments
+
+- Letterforms follow the Vietnamese primary-school handwriting model in Decision 31/2002/QD-BGDDT.
+- Built with [gftools](https://github.com/googlefonts/gftools), checked with [Font Bakery](https://github.com/fonttools/fontbakery) and [Fontspector](https://github.com/fonttools/fontspector).
+- AI tools (Claude and Gemini) assisted in writing the font-building scripts and in drafting stroke centerlines for the additional Latin characters.
 
 ## License
 

@@ -86,3 +86,49 @@ jobs:
         with:
           name: fontbakery-${{ matrix.family }}
           path: out/
+
+  fontspector:
+    name: Fontspector (${{ matrix.family }})
+    needs: build
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut]
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Remove checked-in TTFs before downloading build artifact
+        run: rm -rf fonts/ttf
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: fonts
+          path: fonts/ttf/
+
+      - name: Install Fontspector
+        run: |
+          mkdir -p "$RUNNER_TEMP/fontspector"
+          gh release download fontspector-v1.9.3 --repo fonttools/fontspector \
+            --pattern 'fontspector-*-x86_64-unknown-linux-gnu.tar.gz' --dir "$RUNNER_TEMP/fontspector"
+          tar -xzf "$RUNNER_TEMP"/fontspector/*.tar.gz -C "$RUNNER_TEMP/fontspector"
+          find "$RUNNER_TEMP/fontspector" -name fontspector -type f -exec cp {} "$RUNNER_TEMP/fontspector-bin" \;
+          chmod +x "$RUNNER_TEMP/fontspector-bin"
+
+      - name: Run googlefonts profile
+        run: |
+          mkdir -p out
+          set +e
+          "$RUNNER_TEMP/fontspector-bin" --profile googlefonts --loglevel WARN --succinct \
+            --ghmarkdown out/${{ matrix.family }}.md --json out/${{ matrix.family }}.json \
+            fonts/ttf/${{ matrix.family }}-*.ttf
+          echo "Fontspector exit code: $?"
+          cat out/${{ matrix.family }}.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fontspector-${{ matrix.family }}
+          path: out/
