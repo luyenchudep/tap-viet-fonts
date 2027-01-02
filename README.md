@@ -27,6 +27,16 @@ The repository includes two main families—**Sao Mai Tap Viet** (monoline) and 
 | **Xoan Net Dut** | Regular | `fonts/ttf/XoanNetDut-Regular.ttf` | Thick-and-thin dashed upright for tracing |
 | **Xoan Net Dut** | Italic | `fonts/ttf/XoanNetDut-Italic.ttf` | Thick-and-thin dashed, 15° slant, for tracing |
 
+### Thien Ly
+
+![Thien Ly specimen: Vietnamese alphabet, tone marks and digits](documentation/thien-ly-1.png)
+
+**Thien Ly** (*Thiên Lý*, named after the Tonkin jasmine flower) is a connected pointed-pen script in one style, Regular (`fonts/ttf/ThienLy-Regular.ttf`). It is separate from the primary-school families above and is meant for adults practising ornamental handwriting and for invitations, titles and certificates.
+
+- Drawn from original stroke centerlines; the letters slant 37 degrees and use 2000 units per em.
+- Letters join automatically, including after `o`, `b`, `v` and `w` (`calt`), with pair spacing (`kern`) and combining-mark positioning (`mark`, `mkmk`).
+- Full Vietnamese in both precomposed and combining Unicode, and the GF Latin Core character set.
+
 ## Download
 
 - Download a packaged `.zip` archive from the [Releases](https://github.com/luyenchudep/tap-viet-fonts/releases) page.
@@ -54,6 +64,7 @@ The static TrueType fonts in [`fonts/ttf/`](fonts/ttf/) are built from the UFO s
 
 ## Changelog
 
+- **Thien Ly 1.000 (2 January 2027):** new connected pointed-pen script family. The other families are unchanged.
 - **1.000 (5 December 2026):** first complete release. 12 static styles built from UFO sources, GF Latin Core coverage, Bold Italic styles added to both main families.
 - **0.200 (5 December 2026):** fonts moved from the web application to this repository; corrected copyright string and vertical metrics.
 

@@ -2,7 +2,7 @@
 .PHONY: build venv test clean
 
 export PATH := $(CURDIR)/venv/bin:$(PATH)
-FAMILIES := SaoMaiTapViet SaoMaiTapVietNetDut Xoan XoanNetDut
+FAMILIES := SaoMaiTapViet SaoMaiTapVietNetDut Xoan XoanNetDut ThienLy
 
 # Dựng các file font tĩnh TTF từ UFO bằng gftools builder
 build:

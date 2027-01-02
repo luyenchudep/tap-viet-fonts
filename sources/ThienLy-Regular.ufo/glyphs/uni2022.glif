@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni2022" format="2">
+	<advance width="425"/>
+	<unicode hex="2022"/>
+	<outline>
+		<contour>
+			<point x="249" y="512"/>
+			<point x="264" y="508"/>
+			<point x="277" y="503" type="curve"/>
+			<point x="292" y="498"/>
+			<point x="305" y="488"/>
+			<point x="316" y="477" type="curve"/>
+			<point x="339" y="454"/>
+			<point x="349" y="426"/>
+			<point x="349" y="398" type="curve"/>
+			<point x="349" y="339"/>
+			<point x="303" y="282"/>
+			<point x="235" y="282" type="curve"/>
+			<point x="166" y="282"/>
+			<point x="120" y="339"/>
+			<point x="120" y="398" type="curve"/>
+			<point x="120" y="426"/>
+			<point x="130" y="454"/>
+			<point x="153" y="477" type="curve"/>
+			<point x="164" y="488"/>
+			<point x="177" y="498"/>
+			<point x="192" y="503" type="curve"/>
+			<point x="206" y="508"/>
+			<point x="220" y="512"/>
+			<point x="235" y="512" type="curve"/>
+		</contour>
+	</outline>
+</glyph>
