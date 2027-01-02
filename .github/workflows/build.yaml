@@ -47,7 +47,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut]
+        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut, ThienLy]
     steps:
       - uses: actions/checkout@v4
 
@@ -94,7 +94,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut]
+        family: [SaoMaiTapViet, SaoMaiTapVietNetDut, Xoan, XoanNetDut, ThienLy]
     env:
       GH_TOKEN: ${{ github.token }}
     steps:

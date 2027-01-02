@@ -12,6 +12,8 @@ To regenerate the UFO sources from a local clone of the application repository p
 npm install --prefix tools/font
 node tools/font/sinh-font.js --ufo ../tap-viet-fonts/sources
 node tools/font/sinh-font-vd.js --ufo ../tap-viet-fonts/sources
+node tools/font/thien-ly/sinh_font.js --day-du
+node tools/font/thien-ly/xuat_ufo.js ../tap-viet-fonts/sources
 ```
 
 To build the static TrueType fonts into [`fonts/ttf/`](../fonts/ttf/) and run Font Bakery checks locally from the root of this repository:

@@ -39,6 +39,21 @@ Bộ font gồm **hai họ chữ** (mỗi họ có đủ **Regular**, **Italic**
 
 ---
 
+## Thiên Lý: chữ thảo thanh đậm, tự nối nét
+
+![Mẫu font Thiên Lý: bảng chữ cái tiếng Việt, dấu thanh và chữ số](documentation/thien-ly-1.png)
+
+**Thiên Lý** (trong máy hiện tên **Thien Ly**, file `ThienLy-Regular.ttf`) là font chữ thảo nghiêng 37 độ, nét mảnh và nét đậm tách bạch, một kiểu Regular. Font này không theo mẫu chữ tiểu học như hai họ trên, hợp cho người lớn luyện chữ đẹp, làm thiệp, tựa đề, giấy khen.
+
+- Các chữ trong một từ tự nối liền nhau, kể cả sau *o, b, v, w*.
+- Đủ tiếng Việt Unicode, gõ dựng sẵn hay tổ hợp đều hiện đúng; đủ bộ ký tự GF Latin Core.
+- Trong Microsoft Word, muốn chữ nối đúng thì vào **Font → Advanced**, đánh dấu **Use Contextual Alternates** và chọn **Kerning for fonts**.
+- Mọi chữ do dự án tự vẽ từ đường tâm nét, không lấy từ font nào khác.
+
+Các phần hướng dẫn cài đặt bên dưới dùng được cho cả Thiên Lý. Phần cỡ chữ theo ô li chỉ dành cho Sao Mai và Xoan.
+
+---
+
 ## Tải font ở đâu
 
 Bạn có thể tải bộ 12 file font theo một trong hai cách:
